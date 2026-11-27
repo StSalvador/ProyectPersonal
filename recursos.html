@@ -3,40 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Videoclips - Luis Miguel</title>
-  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+  <title>Videoclips | Luis Miguel</title>
+  <link rel="icon" type="image/png" href="iconos/LM_2.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Hojas de estilo -->
   <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/secciones.css">
+
   <script src="js/menu.js" defer></script>
 </head>
 <body>
-  
   <header class="cabecera">
     <div class="contenedor barra">
-      <a class="marca" href="index.html" aria-label="Luis Miguel, ir al inicio">
-        <img src="iconos/favicon.svg" alt="" width="42" height="42">
-        LM
+      <a class="marca" href="index.html" target="_self" aria-label="Luis Miguel, ir al inicio">
+        <img src="iconos/LM_2.png" alt="Logo Luis Miguel" width="48" height="48">
       </a>
-      
-      <button id="boton-menu" class="hamburguesa" type="button" aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+
+      <button id="boton-menu" class="hamburguesa" type="button"
+              aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
         <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
         <span id="texto-menu">Menú</span>
       </button>
 
       <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
         <ul class="menu">
-          <li><a href="index.html#inicio">Inicio</a></li>
-          <li><a href="index.html#nosotros">Biografía</a></li>
+          <li><a href="index.html#inicio" target="_self">Inicio</a></li>
+          <li><a href="index.html#nosotros" target="_self">Biografía</a></li>
           <li>
             <details id="resolver" class="desplegable">
-              <summary>Discografía</summary>
+              <summary>Álbumes Destacados</summary>
               <ul class="submenu">
-                <li><a href="index.html#servicios">Romance</a></li>
-                <li><a href="index.html#orientador">Aries</a></li>
-                <li><a href="index.html#contacto">20 años</a></li>
+                <li><a href="index.html#servicios" target="_self">Romance</a></li>
+                <li><a href="index.html#orientador" target="_self">Aries</a></li>
+                <li><a href="index.html#contacto" target="_self">20 años</a></li>
               </ul>
             </details>
           </li>
-          <li><a href="recursos.html">Videoclips</a></li>
+          <li><a href="recursos.html" target="_self">Videoclips</a></li>
         </ul>
       </nav>
     </div>
@@ -44,50 +52,98 @@
 
   <main>
     <section class="contenedor biografia">
-      <h2>VIDEOCLIP DESTACADOS</h2>
+      <h2>VIDEOCLIPS DESTACADOS</h2>
       <div class="bio-contenido">
         <p>Revive las mejores presentaciones en vivo y grandes éxitos de "El Sol de México".</p>
-        
+
         <div class="grid-videos">
-          
           <div class="video-item">
             <h3>La Incondicional</h3>
             <div class="video-responsive">
-              <iframe src="https://www.youtube.com/embed/FwXiue9-0Eg" title="La Incondicional" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <iframe
+                src="https://www.youtube.com/embed/FwXiue9-0Eg"
+                title="La Incondicional"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
           </div>
 
           <div class="video-item">
             <h3>Pensar en Ti (En Vivo)</h3>
             <div class="video-responsive">
-              <iframe src="https://www.youtube.com/embed/VQztBLyZ3y0" title="Pensar en Ti (En Vivo)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <iframe
+                src="https://www.youtube.com/embed/VQztBLyZ3y0"
+                title="Pensar en Ti (En Vivo)"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
           </div>
 
           <div class="video-item">
             <h3>Hasta Que Me Olvides (En Vivo)</h3>
             <div class="video-responsive">
-              <iframe src="https://www.youtube.com/embed/CMyu2H56DBk" title="Hasta Que Me Olvides (En Vivo)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <iframe
+                src="https://www.youtube.com/embed/CMyu2H56DBk"
+                title="Hasta Que Me Olvides (En Vivo)"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
           </div>
 
           <div class="video-item">
             <h3>No Existen Límites</h3>
             <div class="video-responsive">
-              <iframe src="https://www.youtube.com/embed/vBjrW_juMbk" title="No Existen Límites" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <iframe
+                src="https://www.youtube.com/embed/vBjrW_juMbk"
+                title="No Existen Límites"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
           </div>
-
         </div>
       </div>
     </section>
   </main>
 
+  <!-- PIE DE PÁGINA -->
   <footer class="pie-pagina">
-    <div class="contenedor">
-      <p>2026 Luis Miguel | Spotify | Apple Music | YouTube</p>
+    <div class="contenedor footer-contenido">
+      <div class="footer-marca">
+        <p class="footer-titulo">Luis Miguel — Sitio Tributario</p>
+        <p class="footer-copy">© 2026 Proyecto Personal. Todos los derechos reservados.</p>
+      </div>
+
+      <div class="footer-redes">
+        <p class="footer-subtitulo">Cuentas Oficiales</p>
+        <ul class="lista-redes">
+          <li><a href="https://luismigueloficial.com/" target="_blank" rel="noopener noreferrer">Sitio Oficial</a></li>
+          <li><a href="https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+          <li><a href="https://www.youtube.com/@LuisMiguelOficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://www.instagram.com/luismiguel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com/luismiguelofficial/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-legal">
+        <p class="footer-subtitulo">Información Legal</p>
+        <a href="docs/ley-proteccion-datos.pdf" target="_blank" rel="noopener noreferrer" class="enlace-pdf">
+          Ley de Protección de Datos Personales (PDF)
+        </a>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>
+

@@ -2,121 +2,168 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <!-- PASO 1. El navegador debe utilizar el ancho real del celular. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ACME | Menú responsive</title>
-  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+  <title>Luis Miguel | El Sol de México</title>
+  <link rel="icon" type="image/png" href="iconos/LM_2.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Hojas de estilo -->
   <link rel="stylesheet" href="css/estilos.css">
-  <!-- defer espera a que el HTML esté listo antes de ejecutar el JS. -->
+  <link rel="stylesheet" href="css/secciones.css">
+
   <script src="js/menu.js" defer></script>
 </head>
 <body>
-  <!-- PASO 2. sticky en CSS mantiene este encabezado visible al bajar. -->
   <header class="cabecera">
     <div class="contenedor barra">
-      <!-- Se conserva el logotipo original del archivo proporcionado. -->
-      <a class="marca" href="#inicio" aria-label="Luis Miguel, ir al inicio">
-        <img src="iconos/favicon.svg" alt="" width="42" height="42">
-        LM
+      <a class="marca" href="#inicio" target="_self" aria-label="Luis Miguel, ir al inicio">
+        <img src="iconos/LM_2.png" alt="Logo Luis Miguel" width="48" height="48">
       </a>
-      <!-- PASO 3. El botón controla la navegación cuyo id es navegacion. -->
-      <!-- Un button ya funciona con clic, toque, Enter y espacio. -->
+
       <button id="boton-menu" class="hamburguesa" type="button"
               aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
         <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
         <span id="texto-menu">Menú</span>
       </button>
+
       <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
         <ul class="menu">
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#nosotros">Biografía</a></li>
+          <li><a href="#inicio" target="_self">Inicio</a></li>
+          <li><a href="#nosotros" target="_self">Biografía</a></li>
           <li>
-            <!-- El submenú que el profesor exige mantener -->
             <details id="resolver" class="desplegable">
               <summary>Álbumes Destacados</summary>
               <ul class="submenu">
-                <li><a href="#servicios">Romance</a></li>
-                <li><a href="#orientador">Aries</a></li>
-                <li><a href="#contacto">20 años</a></li>
+                <li><a href="#servicios" target="_self">Romance</a></li>
+                <li><a href="#orientador" target="_self">Aries</a></li>
+                <li><a href="#contacto" target="_self">20 años</a></li>
               </ul>
             </details>
           </li>
-          <li><a href="recursos.html">Videoclips</a></li>
+          <li><a href="recursos.html" target="_self">Videoclips</a></li>
         </ul>
       </nav>
-  </div>
-</header>
-
-<main>
-  <!-- SECCIÓN INICIO -->
-  <section id="inicio" class="contenedor hero">
-    <div class="hero-texto">
-      <h1>EL SOL DE MÉXICO</h1>
-      <p>Toda una vida de romanticismo con los boleros que marcaron una época.</p>
-      <button class="btn-primario" onclick="location.href='#nosotros'"> VER BIOGRAFÍA </button>
     </div>
-    <div class="hero-imagen">
-      <img src="img/portada.jpg" alt="Luis Miguel" class="foto-hero">
-    </div>
-  </section>
+  </header>
 
-  <!-- SECCIÓN DISCOGRAFÍA -->
-  <section id="discografia" class="contenedor albumes">
-    <h2>ÁLBUMES DESTACADOS</h2>
-    <div class="grid-albumes">
-      <article class="tarjeta-album" id="servicios">
-        <img src="img/romance.jpg" alt="Álbum Romance" class="foto-album">
-        <h3>Romance</h3>
-        <p>Romance (1991)<br>Boleros clásicos</p>
-        
-        <details class="desplegable-temas">
-          <summary class="btn-secundario"> Ver temas </summary>
-          <ul class="lista-canciones">
-            <li>1. No Me Platiques Más</li>
-            <li>2. Inolvidable</li>
-            <li>3. La Puerta</li>
-            <li>4. Contigo en la Distancia</li>
-            <li>5. Mucho Corazón</li>
-          </ul>
-        </details>
-      </article>
+  <main>
+    <!-- SECCIÓN FORMULARIO (CLUB DE FANS / ENCUESTA) -->
+    <section id="encuesta" class="contenedor seccion-formulario">
+      <h2>ENCUESTA PARA FANS</h2>
+      <p>Cuéntanos cuál es tu etapa favorita de "El Sol de México" y únete a nuestra comunidad.</p>
 
-      <article class="tarjeta-album" id="orientador">
-        <img src="img/aries.jpg" alt="Álbum Aries" class="foto-album">
-        <h3>ARIES</h3>
-        <p>ARIES (1993)<br>Pop latino</p>
-        
-        <details class="desplegable-temas">
-          <summary class="btn-secundario"> Ver temas </summary>
-          <ul class="lista-canciones">
-            <li>1. Suave</li>
-            <li>2. Hasta Que Me Olvides</li>
-            <li>3. Qué Nivel de Mujer</li>
-            <li>4. Ayer</li>
-            <li>5. Me Niego A Estar Solo</li>
-          </ul>
-        </details>
-      </article>
+      <form class="formulario-fans" action="#" method="post">
+        <div class="campo-form">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
 
-      <article class="tarjeta-album" id="contacto">
-        <img src="img/20anos.jpg" alt="Álbum 20 años" class="foto-album">
-        <h3>20 años</h3>
-        <p>20 años (1990)<br>Balada</p>
-        
-        <details class="desplegable-temas">
-          <summary class="btn-secundario"> Ver temas </summary>
-          <ul class="lista-canciones">
-            <li>1. Entrégate</li>
-            <li>2. Oro de Ley</li>
-            <li>3. Tengo Todo Excepto a Ti</li>
-            <li>4. Será Que No Me Amas</li>
-            <li>5. Amante del Amor</li>
-          </ul>
-        </details>
-      </article>
-    </div>
-  </section>
-  <!-- SECCIÓN BIOGRAFÍA -->
+        <!-- Lista desplegable (select - option) -->
+        <div class="campo-form">
+          <label for="album-fav">¿Cuál es tu álbum favorito?</label>
+          <select id="album-fav" name="album_fav" required>
+            <option value="">-- Selecciona un álbum --</option>
+            <option value="romance">Romance (1991)</option>
+            <option value="aries">Aries (1993)</option>
+            <option value="20anos">20 años (1990)</option>
+            <option value="mexico">México en la Piel (2004)</option>
+          </select>
+        </div>
+
+        <!-- Botones Radio -->
+        <fieldset class="grupo-opciones">
+          <legend>¿Qué género disfrutas más en su voz?</legend>
+          <label><input type="radio" name="genero" value="bolero" required> Boleros</label>
+          <label><input type="radio" name="genero" value="pop"> Pop latino / Balada</label>
+          <label><input type="radio" name="genero" value="mariachi"> Mariachi</label>
+        </fieldset>
+
+        <!-- Casillas Checkbox -->
+        <fieldset class="grupo-opciones">
+          <legend>¿Qué contenido te gustaría ver en el sitio?</legend>
+          <label><input type="checkbox" name="intereses" value="conciertos"> Fechas de conciertos</label>
+          <label><input type="checkbox" name="intereses" value="letras"> Letras e historia de canciones</label>
+          <label><input type="checkbox" name="intereses" value="curiosidades"> Curiosidades y entrevistas</label>
+        </fieldset>
+
+        <button type="submit" class="btn-primario">ENVIAR RESPUESTA</button>
+      </form>
+    </section>
+
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio" class="contenedor hero">
+      <div class="hero-texto">
+        <h1>EL SOL DE MÉXICO</h1>
+        <p>Toda una vida de romanticismo con los boleros que marcaron una época. Este sitio reúne en un solo lugar la biografía, discografía clave y videoclips oficiales de Luis Miguel para fans y nuevos oyentes.</p>
+        <button class="btn-primario" onclick="location.href='#nosotros'">VER BIOGRAFÍA</button>
+      </div>
+      <div class="hero-imagen">
+        <img src="img/portada.jpg" alt="Luis Miguel" class="foto-hero">
+      </div>
+    </section>
+
+    <!-- SECCIÓN DISCOGRAFÍA -->
+    <section id="discografia" class="contenedor albumes">
+      <h2>ÁLBUMES DESTACADOS</h2>
+      <div class="grid-albumes">
+        <article class="tarjeta-album" id="servicios">
+          <img src="img/romance.jpg" alt="Álbum Romance" class="foto-album">
+          <h3>Romance</h3>
+          <p>Romance (1991)<br>Boleros clásicos</p>
+
+          <details class="desplegable-temas">
+            <summary class="btn-secundario">Ver temas</summary>
+            <ul class="lista-canciones">
+              <li>1. No Me Platiques Más</li>
+              <li>2. Inolvidable</li>
+              <li>3. La Puerta</li>
+              <li>4. Contigo en la Distancia</li>
+              <li>5. Mucho Corazón</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="tarjeta-album" id="orientador">
+          <img src="img/aries.jpg" alt="Álbum Aries" class="foto-album">
+          <h3>ARIES</h3>
+          <p>ARIES (1993)<br>Pop latino</p>
+
+          <details class="desplegable-temas">
+            <summary class="btn-secundario">Ver temas</summary>
+            <ul class="lista-canciones">
+              <li>1. Suave</li>
+              <li>2. Hasta Que Me Olvides</li>
+              <li>3. Qué Nivel de Mujer</li>
+              <li>4. Ayer</li>
+              <li>5. Me Niego A Estar Solo</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="tarjeta-album" id="contacto">
+          <img src="img/20anos.jpg" alt="Álbum 20 años" class="foto-album">
+          <h3>20 años</h3>
+          <p>20 años (1990)<br>Balada</p>
+
+          <details class="desplegable-temas">
+            <summary class="btn-secundario">Ver temas</summary>
+            <ul class="lista-canciones">
+              <li>1. Entrégate</li>
+              <li>2. Oro de Ley</li>
+              <li>3. Tengo Todo Excepto a Ti</li>
+              <li>4. Será Que No Me Amas</li>
+              <li>5. Amante del Amor</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN BIOGRAFÍA -->
     <section id="nosotros" class="contenedor biografia">
       <h2>BIOGRAFÍA</h2>
       <div class="cuadro-biografia">
@@ -128,10 +175,31 @@
 
   <!-- PIE DE PÁGINA -->
   <footer class="pie-pagina">
-    <div class="contenedor">
-      <p>2026 Luis Miguel | Spotify | Apple Music | YouTube</p>
+    <div class="contenedor footer-contenido">
+      <div class="footer-marca">
+        <p class="footer-titulo">Luis Miguel — Sitio Tributario</p>
+        <p class="footer-copy">© 2026 Proyecto Personal. Todos los derechos reservados.</p>
+      </div>
+
+      <div class="footer-redes">
+        <p class="footer-subtitulo">Cuentas Oficiales</p>
+        <ul class="lista-redes">
+          <li><a href="https://luismigueloficial.com/" target="_blank" rel="noopener noreferrer">Sitio Oficial</a></li>
+          <li><a href="https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+          <li><a href="https://www.youtube.com/@LuisMiguelOficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://www.instagram.com/luismiguel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com/luismiguelofficial/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-legal">
+        <p class="footer-subtitulo">Información Legal</p>
+        <a href="docs/ley-proteccion-datos.pdf" target="_blank" rel="noopener noreferrer" class="enlace-pdf">
+          Ley de Protección de Datos Personales (PDF)
+        </a>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>
+
